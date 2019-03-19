@@ -15,26 +15,15 @@ Windows电脑相对于安卓手机和苹果手机是最好翻墙的，翻墙资�
 
 自动跳出的无界浏览主页，不看可以关掉。
 
-[无界浏览下载地址](http://dt3.8tupian.com/11342a69b1000.pg3)
-
-支付宝扫码支付10元一次性下载费用。
-
-![](https://github.com/zmike1993/hello-world/blob/master/13.png)
- 
-第二步：支付成功后根据提示刷新有二维码那个界面（电脑按F5），相关文件就自动下载了。保存下载文件（文件名字是个字母）然后打开。然后就可以自由上网了。
-
-![](https://github.com/zmike1993/hello-world/blob/master/14.png)
- 
+[无界浏览下载地址](https://item.taobao.com/item.htm?id=585777204436)
 
 2.蓝灯翻墙软件
 
 ![](https://github.com/zmike1993/hello-world/blob/master/15.png)
 
-蓝灯翻墙软件也是很多大陆翻墙网民免费软件的一大选项，具体下载和无界浏览操作步骤类似。 
+蓝灯翻墙软件也是很多大陆翻墙网民免费软件的一大选项，目前下载量也比较多。
 
-[蓝灯windows版本下载地址](http://dt2.8tupian.com/11342a67b1000.pg3)
-
-![](https://github.com/zmike1993/hello-world/blob/master/16.png) 
+[蓝灯翻墙软件下载地址](https://item.taobao.com/item.htm?id=585777204436)
 
 记得可以翻墙之后多收集一些方法和软件，备用。
 
