@@ -15,7 +15,7 @@ Windows电脑相对于安卓手机和苹果手机是最好翻墙的，翻墙资�
 
 自动跳出的无界浏览主页，不看可以关掉。
 
-[无界浏览下载地址](https://item.taobao.com/item.htm?id=585777204436)
+[无界浏览下载地址](https://git.io/vEJlj)
 
 2.蓝灯翻墙软件
 
@@ -23,7 +23,8 @@ Windows电脑相对于安卓手机和苹果手机是最好翻墙的，翻墙资�
 
 蓝灯翻墙软件也是很多大陆翻墙网民免费软件的一大选项，目前下载量也比较多。
 
-[蓝灯翻墙软件下载地址](https://item.taobao.com/item.htm?id=585777204436)
+[蓝灯翻墙软件下载地址](https://github.com/getlantern/download#%E8%93%9D%E7%81%AFlantern%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC%E4%B8%8B%E8%BD%BD
+)
 
 记得可以翻墙之后多收集一些方法和软件，备用。
 
