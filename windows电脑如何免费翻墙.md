@@ -28,11 +28,9 @@ Windows电脑相对于安卓手机和苹果手机是最好翻墙的，翻墙资�
 
 3.SSR翻墙软件Windows客户端，配合流量节点，稳定性和速度都非常好。
 
-获取方式
+获取方式：搜索添加海外微信号：ThinkingGrocery1999询问客户端文件及安装指导，也可直接扫描二维码添加询问
 
-（1）发送邮件到zmike1993@gmail.com获取客户端及安装教程，也可直接通过邮件询问如何安装
-
-（2）搜索添加海外微信号：deliverman询问客户端文件及安装指导，也可直接扫描二维码添加询问![](https://github.com/zmike1993/hello-world/blob/master/%E9%85%B8%E9%85%B8%E4%B9%B3ssr%E5%BE%AE%E4%BF%A1%E4%BA%8C%E7%BB%B4%E7%A0%81.jpg)
+![](https://github.com/zmike1993/hello-world/blob/master/%E5%8A%A0%E6%88%91%E7%9A%84%E4%BA%8C%E7%BB%B4%E7%A0%81.jpg)
 
 记得可以翻墙之后多收集一些方法和软件，备用。
 
