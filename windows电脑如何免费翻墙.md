@@ -1,9 +1,8 @@
-再次提醒：翻墙出去后首要的是谷歌搜索“如何翻墙”，学会更多的翻墙技能和储备备用的翻墙软件，因为墙越来越高，说不定哪天某个方法和软件就失效了。
+# 前言
 
-Windows电脑相对于安卓手机和苹果手机是最好翻墙的，翻墙资源也是最多的。
-下面介绍两种翻墙windows电脑免费翻墙软件。
+Windows电脑相对于安卓手机和苹果手机是最好翻墙的，翻墙资源也是最多的。下面介绍两种翻墙windows电脑免费翻墙软件。
 
-1.无界浏览
+## 1.无界浏览
 
 无界浏览最大的优势在于免费，匿名浏览带隐藏模式，网速不错，自动更新对抗封锁，而且稳定可靠，是很多大陆网民免费翻墙软件的首选。这个软件不需要安装，而且只有3.5M，可以装在U盘里，即插即用。缺点：速度不稳定，有时很慢，有时打不开或者要很久。
 
@@ -17,7 +16,7 @@ Windows电脑相对于安卓手机和苹果手机是最好翻墙的，翻墙资�
 
 [无界浏览下载地址](https://git.io/vEJlj)
 
-2.蓝灯翻墙软件
+## 2.蓝灯翻墙软件
 
 ![](https://github.com/zmike1993/hello-world/blob/master/15.png)
 
@@ -26,11 +25,91 @@ Windows电脑相对于安卓手机和苹果手机是最好翻墙的，翻墙资�
 [蓝灯翻墙软件下载地址](https://github.com/getlantern/download#%E8%93%9D%E7%81%AFlantern%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC%E4%B8%8B%E8%BD%BD
 )   缺点：有时不能用，速度慢。
 
-3.SSR翻墙软件Windows客户端，配合流量节点，稳定性和速度都非常好。
+## 3.SSR翻墙软件
 
-获取方式：搜索添加海外微信号：ThinkingGrocery1999询问客户端文件及安装指导，也可直接扫描二维码添加询问
+ssr（shadowsocks的简称）Windows客户端，配合流量节点，稳定性和速度都非常好，是重点推荐的Windows翻墙方式。下面详细介绍ssr翻墙软件Windows教程。
 
-![](https://github.com/zmike1993/hello-world/blob/master/%E5%8A%A0%E6%88%91%E7%9A%84%E4%BA%8C%E7%BB%B4%E7%A0%81.jpg)
+提示：Windows软件最低支持XP版本，为避免出现兼容性问题强烈建议使用Windows10
+
+### 软件下载
+
+点击以下链接开始下载，你下也可以到GitHub自行下载
+
+[下载地址1](https://github.com/zmike1993/hello-world/blob/master/ShadowsocksR-4.7.0-win.zip)
+
+[下载地址2](https://firebasestorage.googleapis.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-LdQC7T3GeVvP-dCgEBw%2F-LdRVQ2ewHXBJxj4M2Bc%2F-LdSwKirQ_5fEFGEh4_R%2FShadowsocksR-4.7.0-win.zip?alt=media&token=e9b81320-1ff3-4c68-93a7-22a4633ee311)
+
+[下载地址3](https://github.com/zmike1993/hello-world/blob/master/ShadowsocksR-win-5.1.5.7z)
+
+### 软件安装
+
+系统版本：Windows XP及以上版本，推荐Windows10 安装环境：Microsoft .NET Framework 2，建议升级到Microsoft .NET Framework 4
+
+1. 下载软件包得到一个zip压缩包，将所有文件解压到非中文目录
+
+![](https://github.com/zmike1993/hello-world/blob/picture/20190907-23.png)
+
+2. 运行ShadowsocksR-dotnet4.0.exe（如果无法运行请使用ShadowsocksR-dotnet2.0.exe） 
+
+![](https://github.com/zmike1993/hello-world/blob/picture/20190907-24.png)
+
+3. 第一次运行可能需要允许通过防火墙，勾选全部网络，点击允许访问 
+
+![](https://github.com/zmike1993/hello-world/blob/picture/20190907-25.png)
+
+4. 此时ShadowsocksR已经开始运行，任务栏系统托盘处有小飞机图标
+
+### 节点订阅
+
+安装软件后只有默认的无效节点，你需要将免费节点或者购买的节点导入到ShadowsocksR软件中
+
+1. 右键系统托盘处的小飞机图标→【服务器订阅】→【SSR服务器订阅设置】 
+
+![](https://github.com/zmike1993/hello-world/blob/picture/20190907-26.png)
+
+2. 弹出【订阅设置】窗口，先点击【Add】，再将订阅地址复制粘贴进【网址】栏，点击确定。
+
+![](https://github.com/zmike1993/hello-world/blob/picture/20190907-27.png)
+
+注意： 一定要确保将订阅地址复制进【网址】栏，替换掉点击Add时自动产生的地址。
+ 
+3. 右键系统托盘处的小飞机图标→【服务器订阅】→【更新SSR服务器订阅（不通过代理）】
+
+![](https://github.com/zmike1993/hello-world/blob/picture/20190907-28.png)
+ 
+稍等片刻系统会提示订阅结果，此时摘星节点已经导入到ShadowsocksR软件中了 
+
+![](https://github.com/zmike1993/hello-world/blob/picture/20190907-29.png)
+
+### 软件配置
+
+1. 右键系统托盘处的小飞机图标→【服务器】→【摘星】，选择节点 
+
+![](https://github.com/zmike1993/hello-world/blob/picture/20190907-30.png)
+
+2. 右键系统托盘处的小飞机图标→【系统代理模式】→【全局模式】 
+
+![](https://github.com/zmike1993/hello-world/blob/picture/20190907-31.png)
+
+3. 右键系统托盘处的小飞机图标→【代理规则】→【绕过局域网和大陆】 
+
+![](https://github.com/zmike1993/hello-world/blob/picture/20190907-32.png)
+
+4. 关闭负载均衡，把勾取消掉
+
+![](https://github.com/zmike1993/hello-world/blob/picture/20190907-33.png)
+ 
+### 节点断开与退出
+
+1. 右键系统托盘处的小飞机图标→【系统代理模式】→【直连模式】 
+
+![](https://github.com/zmike1993/hello-world/blob/picture/20190907-34.png)
+
+2. 右键系统托盘处的小飞机图标→【退出】 
+
+![](https://github.com/zmike1993/hello-world/blob/picture/20190907-35.png)
+
+# 叮嘱
 
 记得可以翻墙之后多收集一些方法和软件，备用。
 
