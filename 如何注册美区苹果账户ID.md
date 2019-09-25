@@ -16,13 +16,13 @@
 ![](https://github.com/zmike1993/hello-world/blob/picture/20190925-03.png)
 
 
-# 第四步 添加付款方式，选none
+# 第四步 添加付款方式
 ![](https://github.com/zmike1993/hello-world/blob/picture/20190925-04.png)
 
 
 提示：如果你直接打开翻墙软件用美国IP地址注册就会有none（无）这个选项，推荐[Windows翻墙](https://github.com/zmike1993/hello-world/wiki/windows%E7%94%B5%E8%84%91%E5%A6%82%E4%BD%95%E5%85%8D%E8%B4%B9%E7%BF%BB%E5%A2%99)环境下注册美区ID。至于美国地址，请百度美国地址生成网站，随便填一个也要像个样子啊。
 
-# 第五步 登录
+# 第五步 选none，选无，总之没有钱！
 ![](https://github.com/zmike1993/hello-world/blob/picture/20190925-05.png)
 
 # 第六步 还是登录
