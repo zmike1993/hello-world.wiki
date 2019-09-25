@@ -19,8 +19,6 @@
 
 ----延伸阅读-----
 
-[SSR付费节点（实时更新）](https://github.com/zmike1993/hello-world/wiki/SSR%E4%BB%98%E8%B4%B9%E8%8A%82%E7%82%B9%EF%BC%88%E5%AE%9E%E6%97%B6%E6%9B%B4%E6%96%B0%EF%BC%89)
-
 [SSR免费节点（实时更新）](https://github.com/zmike1993/hello-world/wiki/SSR%E5%85%8D%E8%B4%B9%E8%8A%82%E7%82%B9%EF%BC%88%E5%AE%9E%E6%97%B6%E6%9B%B4%E6%96%B0%EF%BC%89)
 
 [安卓手机如何翻墙](https://github.com/zmike1993/hello-world/wiki/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BA%E5%A6%82%E4%BD%95%E7%BF%BB%E5%A2%99)
