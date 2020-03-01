@@ -25,7 +25,11 @@ Windows电脑相对于安卓手机和苹果手机是最好翻墙的，翻墙资�
 [蓝灯翻墙软件下载地址](https://github.com/getlantern/download#%E8%93%9D%E7%81%AFlantern%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC%E4%B8%8B%E8%BD%BD
 )   缺点：有时不能用，速度慢。
 
-## 3.SSR翻墙软件
+## 3.自由门
+
+老款翻墙软件，网速不行，应急可以用。下载地址：[自由门翻墙软件下载地址](https://github.com/zmike1993/hello-world/blob/master/fg774p.zip)
+
+## 4.SSR翻墙软件
 
 ssr（shadowsocks的简称）Windows客户端，配合流量节点，稳定性和速度都非常好，是重点推荐的Windows翻墙方式。下面详细介绍ssr翻墙软件Windows教程。
 
