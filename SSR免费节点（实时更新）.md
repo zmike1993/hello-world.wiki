@@ -399,6 +399,8 @@
 
 [安卓手机如何翻墙](https://github.com/zmike1993/hello-world/wiki/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BA%E5%A6%82%E4%BD%95%E7%BF%BB%E5%A2%99)
 
+[罗素说，人生而无知，但并不愚蠢。那么是什么让人变蠢？](https://github.com/zmike1993/hello-world/wiki/%E7%BD%97%E7%B4%A0%E8%AF%B4%EF%BC%8C%E4%BA%BA%E7%94%9F%E8%80%8C%E6%97%A0%E7%9F%A5%EF%BC%8C%E4%BD%86%E5%B9%B6%E4%B8%8D%E6%84%9A%E8%A0%A2%E3%80%82%E9%82%A3%E4%B9%88%E6%98%AF%E4%BB%80%E4%B9%88%E8%AE%A9%E4%BA%BA%E5%8F%98%E8%A0%A2%EF%BC%9F)
+
 [苹果手机如何翻墙](https://github.com/zmike1993/hello-world/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E5%A6%82%E4%BD%95%E7%BF%BB%E5%A2%99)
 
 [Windows电脑如何翻墙](https://github.com/zmike1993/hello-world/wiki/windows%E7%94%B5%E8%84%91%E5%A6%82%E4%BD%95%E5%85%8D%E8%B4%B9%E7%BF%BB%E5%A2%99)
