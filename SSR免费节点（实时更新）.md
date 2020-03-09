@@ -1,6 +1,8 @@
 为方便各位网友获取真实全面的信息，提供便利的科学上网（翻墙）的渠道，本站收集最新的免费ssr节点并保持实时更新，同时也提供了付费的翻墙网站供对网速和翻墙体验要求较高的网友选择。
 # 免费节点订阅地址
 
+免费节点网址0：https://zfjvpn.gitbook.io/123/
+
 免费节点订阅地址1：https://ssrsub.00oo000.ooo
 
 免费节点订阅地址2：https://heikejilaila.xyz/keji.php?id=22c7b9fdda20bb7405b270cd75971f66
