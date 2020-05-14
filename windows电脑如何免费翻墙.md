@@ -132,6 +132,8 @@ ssr（shadowsocks的简称）Windows客户端，配合流量节点，稳定性�
 
 -----延伸阅读-----
 
+[从“类比”和“隐喻”来看中共洗脑技术](https://github.com/zmike1993/hello-world/wiki/%E4%BB%8E%E2%80%9C%E7%B1%BB%E6%AF%94%E2%80%9D%E5%92%8C%E2%80%9C%E9%9A%90%E5%96%BB%E2%80%9D%E6%9D%A5%E7%9C%8B%E4%B8%AD%E5%85%B1%E6%B4%97%E8%84%91%E6%8A%80%E6%9C%AF)
+
 [中国的教育缺失了什么？](https://github.com/zmike1993/hello-world/wiki/%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%95%99%E8%82%B2%E7%BC%BA%E5%A4%B1%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%9F)
 
 [李文亮去世那夜，在口罩上写“言论自由”的年轻人后来经历了什么](https://github.com/zmike1993/hello-world/wiki/%E6%9D%8E%E6%96%87%E4%BA%AE%E5%8E%BB%E4%B8%96%E9%82%A3%E5%A4%9C%EF%BC%8C%E5%9C%A8%E5%8F%A3%E7%BD%A9%E4%B8%8A%E5%86%99%E2%80%9C%E8%A8%80%E8%AE%BA%E8%87%AA%E7%94%B1%E2%80%9D%E7%9A%84%E5%B9%B4%E8%BD%BB%E4%BA%BA%E5%90%8E%E6%9D%A5%E7%BB%8F%E5%8E%86%E4%BA%86%E4%BB%80%E4%B9%88)
