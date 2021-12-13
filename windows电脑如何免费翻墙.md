@@ -130,7 +130,7 @@ ssr（shadowsocks的简称）Windows客户端，配合流量节点，稳定性�
 
 也许，他的人生从此与众不同！
 
------延伸阅读-----
+-----延伸阅读-----or[回到主页](https://github.com/zmike1993/hello-world/issues)
 
 [从“类比”和“隐喻”来看中共洗脑技术](https://github.com/zmike1993/hello-world/wiki/%E4%BB%8E%E2%80%9C%E7%B1%BB%E6%AF%94%E2%80%9D%E5%92%8C%E2%80%9C%E9%9A%90%E5%96%BB%E2%80%9D%E6%9D%A5%E7%9C%8B%E4%B8%AD%E5%85%B1%E6%B4%97%E8%84%91%E6%8A%80%E6%9C%AF)
 
