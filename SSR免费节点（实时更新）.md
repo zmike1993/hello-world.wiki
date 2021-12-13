@@ -23,7 +23,7 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIuS4tOaXtjcg6Z+p5Zu9OSDnlLXmiqXpopHpgZPv
 
 PS：其中部分已失效，大家自行切换尝试，可通过测速了解节点可用性。
 
-----延伸阅读-----
+----延伸阅读-----or[回到主页](https://github.com/zmike1993/hello-world/issues)
 
 [“他们的目标是摧毁所有人”：维吾尔集中营的被拘留者指控系统性强奸](https://github.com/zmike1993/hello-world/wiki/%E2%80%9C%E4%BB%96%E4%BB%AC%E7%9A%84%E7%9B%AE%E6%A0%87%E6%98%AF%E6%91%A7%E6%AF%81%E6%89%80%E6%9C%89%E4%BA%BA%E2%80%9D%EF%BC%9A%E7%BB%B4%E5%90%BE%E5%B0%94%E9%9B%86%E4%B8%AD%E8%90%A5%E7%9A%84%E8%A2%AB%E6%8B%98%E7%95%99%E8%80%85%E6%8C%87%E6%8E%A7%E7%B3%BB%E7%BB%9F%E6%80%A7%E5%BC%BA%E5%A5%B8)
 
