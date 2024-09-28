@@ -8,7 +8,18 @@
 
 ### 文章目录
 
-  [issues 文章](https://github.com/zmike1993/hello-world/issues)
+  [博客的首页](https://github.com/zmike1993/hello-world/issues)
+
+  [习近平专栏](https://github.com/zmike1993/hello-world/wiki/1思想杂货铺子目录%E2%80%90习近平专栏)
+
+  [新疆集中营](https://github.com/zmike1993/hello-world/wiki/1思想杂货铺子目录%E2%80%90新疆集中营)
+
+  [四通桥反习](https://github.com/zmike1993/hello-world/wiki/1思想杂货铺子目录%E2%80%90四通桥反习)
+
+  [宣传与洗脑](https://github.com/zmike1993/hello-world/wiki/1思想杂货铺子目录%E2%80%90宣传与洗脑)
+
+  [疫情中的国](https://github.com/zmike1993/hello-world/wiki/1思想杂货铺子目录%E2%80%90疫情中的国)
+
 
 ### 分类导航
 
