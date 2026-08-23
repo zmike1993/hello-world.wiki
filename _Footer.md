@@ -4,8 +4,7 @@
 你也可以将优质的内容分享给你身边的人，根据蝴蝶效应，一个小小举动可以在大西洋刮起一场飓风！
 我相信这些内容在探寻人生意义，追求职业发展，处理个人情感，构建美满家庭和各种人生重大选择中都能或多或少帮到你们，感谢你们的关注和支持！
 
-# 欢迎大家关注我的youtube播客频道 [无声电台](https://www.youtube.com/@wushengpodcast)
-![Podcast Logo](https://github.com/user-attachments/assets/38de89b7-e707-4b0f-88cb-d4567a43d1dc)
+# 欢迎大家关注我的youtube频道 [思想杂货铺](https://www.youtube.com/@thinkingrocery)
 
 ## 我唯一知道的是我一无所知        ----苏格拉底
 
